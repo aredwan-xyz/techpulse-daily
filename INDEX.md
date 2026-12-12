@@ -2,7 +2,7 @@
 
 > *Auto-updated daily · [Back to README](README.md)*
 
-**Last updated:** 2026-12-11
+**Last updated:** 2026-12-12
 
 ---
 
@@ -10,6 +10,7 @@
 
 | Date | Day | Feeds |
 |---|---|---|
+| [2026-12-12](archive/2026/12/2026-12-12.md) | Saturday, Dec 12 | [📰](feeds/news/2026-12-12.md) [🔥](feeds/trending/2026-12-12.md) [🤖](feeds/research/2026-12-12.md) [💡](feeds/challenges/2026-12-12.md) [🛠️](feeds/tools/2026-12-12.md) [🎯](feeds/prompts/2026-12-12.md) [🔐](feeds/security/2026-12-12.md) [📊](feeds/market/2026-12-12.md) [📚](feeds/learning/2026-12-12.md) |
 | [2026-12-11](archive/2026/12/2026-12-11.md) | Friday, Dec 11 | [📰](feeds/news/2026-12-11.md) [🔥](feeds/trending/2026-12-11.md) [🤖](feeds/research/2026-12-11.md) [💡](feeds/challenges/2026-12-11.md) [🛠️](feeds/tools/2026-12-11.md) [🎯](feeds/prompts/2026-12-11.md) [🔐](feeds/security/2026-12-11.md) [📊](feeds/market/2026-12-11.md) [📚](feeds/learning/2026-12-11.md) |
 | [2026-12-10](archive/2026/12/2026-12-10.md) | Thursday, Dec 10 | [📰](feeds/news/2026-12-10.md) [🔥](feeds/trending/2026-12-10.md) [🤖](feeds/research/2026-12-10.md) [💡](feeds/challenges/2026-12-10.md) [🛠️](feeds/tools/2026-12-10.md) [🎯](feeds/prompts/2026-12-10.md) [🔐](feeds/security/2026-12-10.md) [📊](feeds/market/2026-12-10.md) [📚](feeds/learning/2026-12-10.md) |
 | [2026-12-08](archive/2026/12/2026-12-08.md) | Tuesday, Dec 08 | [📰](feeds/news/2026-12-08.md) [🔥](feeds/trending/2026-12-08.md) [🤖](feeds/research/2026-12-08.md) [💡](feeds/challenges/2026-12-08.md) [🛠️](feeds/tools/2026-12-08.md) [🎯](feeds/prompts/2026-12-08.md) [🔐](feeds/security/2026-12-08.md) [📊](feeds/market/2026-12-08.md) [📚](feeds/learning/2026-12-08.md) |
@@ -39,7 +40,6 @@
 | [2026-11-13](archive/2026/11/2026-11-13.md) | Friday, Nov 13 | [📰](feeds/news/2026-11-13.md) [🔥](feeds/trending/2026-11-13.md) [🤖](feeds/research/2026-11-13.md) [💡](feeds/challenges/2026-11-13.md) [🛠️](feeds/tools/2026-11-13.md) [🎯](feeds/prompts/2026-11-13.md) [🔐](feeds/security/2026-11-13.md) [📊](feeds/market/2026-11-13.md) [📚](feeds/learning/2026-11-13.md) |
 | [2026-11-12](archive/2026/11/2026-11-12.md) | Thursday, Nov 12 | [📰](feeds/news/2026-11-12.md) [🔥](feeds/trending/2026-11-12.md) [🤖](feeds/research/2026-11-12.md) [💡](feeds/challenges/2026-11-12.md) [🛠️](feeds/tools/2026-11-12.md) [🎯](feeds/prompts/2026-11-12.md) [🔐](feeds/security/2026-11-12.md) [📊](feeds/market/2026-11-12.md) [📚](feeds/learning/2026-11-12.md) |
 | [2026-11-11](archive/2026/11/2026-11-11.md) | Wednesday, Nov 11 | [📰](feeds/news/2026-11-11.md) [🔥](feeds/trending/2026-11-11.md) [🤖](feeds/research/2026-11-11.md) [💡](feeds/challenges/2026-11-11.md) [🛠️](feeds/tools/2026-11-11.md) [🎯](feeds/prompts/2026-11-11.md) [🔐](feeds/security/2026-11-11.md) [📊](feeds/market/2026-11-11.md) [📚](feeds/learning/2026-11-11.md) |
-| [2026-11-10](archive/2026/11/2026-11-10.md) | Tuesday, Nov 10 | [📰](feeds/news/2026-11-10.md) [🔥](feeds/trending/2026-11-10.md) [🤖](feeds/research/2026-11-10.md) [💡](feeds/challenges/2026-11-10.md) [🛠️](feeds/tools/2026-11-10.md) [🎯](feeds/prompts/2026-11-10.md) [🔐](feeds/security/2026-11-10.md) [📊](feeds/market/2026-11-10.md) [📚](feeds/learning/2026-11-10.md) |
 
 ---
 
@@ -47,15 +47,15 @@
 
 | Feed | Latest | Archive |
 |---|---|---|
-| 📰 Tech News | [Today](feeds/news/2026-12-11.md) | [All Issues](feeds/news/) |
-| 🔥 GitHub Trending | [Today](feeds/trending/2026-12-11.md) | [All Issues](feeds/trending/) |
-| 🤖 AI Research | [Today](feeds/research/2026-12-11.md) | [All Issues](feeds/research/) |
-| 💡 Coding Challenges | [Today](feeds/challenges/2026-12-11.md) | [All Issues](feeds/challenges/) |
-| 🛠️ Tool Spotlights | [Today](feeds/tools/2026-12-11.md) | [All Issues](feeds/tools/) |
-| 🎯 Prompts | [Today](feeds/prompts/2026-12-11.md) | [All Issues](feeds/prompts/) |
-| 🔐 Security | [Today](feeds/security/2026-12-11.md) | [All Issues](feeds/security/) |
-| 📊 Market Pulse | [Today](feeds/market/2026-12-11.md) | [All Issues](feeds/market/) |
-| 📚 Learning | [Today](feeds/learning/2026-12-11.md) | [All Issues](feeds/learning/) |
+| 📰 Tech News | [Today](feeds/news/2026-12-12.md) | [All Issues](feeds/news/) |
+| 🔥 GitHub Trending | [Today](feeds/trending/2026-12-12.md) | [All Issues](feeds/trending/) |
+| 🤖 AI Research | [Today](feeds/research/2026-12-12.md) | [All Issues](feeds/research/) |
+| 💡 Coding Challenges | [Today](feeds/challenges/2026-12-12.md) | [All Issues](feeds/challenges/) |
+| 🛠️ Tool Spotlights | [Today](feeds/tools/2026-12-12.md) | [All Issues](feeds/tools/) |
+| 🎯 Prompts | [Today](feeds/prompts/2026-12-12.md) | [All Issues](feeds/prompts/) |
+| 🔐 Security | [Today](feeds/security/2026-12-12.md) | [All Issues](feeds/security/) |
+| 📊 Market Pulse | [Today](feeds/market/2026-12-12.md) | [All Issues](feeds/market/) |
+| 📚 Learning | [Today](feeds/learning/2026-12-12.md) | [All Issues](feeds/learning/) |
 
 ---
 
@@ -71,7 +71,7 @@
 | 2026 | [September](archive/2026/09/) | 30 issues |
 | 2026 | [October](archive/2026/10/) | 31 issues |
 | 2026 | [November](archive/2026/11/) | 30 issues |
-| 2026 | [December](archive/2026/12/) | 9 issues |
+| 2026 | [December](archive/2026/12/) | 10 issues |
 
 ---
 
