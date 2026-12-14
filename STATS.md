@@ -2,7 +2,7 @@
 
 > *Auto-updated with every daily index run*
 
-**Last updated:** 2026-12-13
+**Last updated:** 2026-12-14
 
 ---
 
@@ -10,18 +10,18 @@
 
 | Metric | Count |
 |---|---|
-| 📅 Days active | 228 |
-| 📝 Total commits (content) | ~14020 |
-| 📰 News digests | 132 |
-| 🔥 Trending snapshots | 132 |
-| 🤖 Research papers summarized | 120 |
-| 💡 Coding challenges | 132 |
-| 🛠️ Tool spotlights | 132 |
+| 📅 Days active | 229 |
+| 📝 Total commits (content) | ~14110 |
+| 📰 News digests | 133 |
+| 🔥 Trending snapshots | 133 |
+| 🤖 Research papers summarized | 121 |
+| 💡 Coding challenges | 133 |
+| 🛠️ Tool spotlights | 133 |
 | 🎯 Prompts published | 133 |
-| 🔐 Security bulletins | 132 |
-| 📊 Market pulses | 133 |
-| 📚 Learning picks | 132 |
-| 🗓️ Daily archives | 224 |
+| 🔐 Security bulletins | 133 |
+| 📊 Market pulses | 134 |
+| 📚 Learning picks | 133 |
+| 🗓️ Daily archives | 225 |
 
 ---
 
